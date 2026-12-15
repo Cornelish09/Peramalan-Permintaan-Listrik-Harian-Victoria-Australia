@@ -1,0 +1,62 @@
+:root {
+  /* Core Palette — White & Blue Editorial Industrial */
+  --white: #ffffff;
+  --paper: #f2f6fc;
+  --ice: #eaf3ff;
+  --ink: #10223a;
+  --muted: #405771;
+  --navy: #092448;
+  --blue: #1555c3;
+  --blue-deep: #123d91;
+  --electric: #377ef6;
+  --sky: #91d5ff;
+  --rule: #cbd9e8;
+  --midnight: #061429;
+  --steel: #afc8e7;
+
+  /* Data Series Semantic Palette (consistent across ALL 10 slides) */
+  --actual: #15263c;
+  --baseline: #91a3b9;
+  --tsr: #1261c9;
+  --sarimax: #087b88;
+  --hybrid: #7355b5;
+  --warning: #a74b23;
+
+  /* Surfaces & Radii */
+  --surface-tint: rgba(234, 243, 252, 0.72);
+  --surface-glass: rgba(255, 255, 255, 0.88);
+  --shadow-soft: 0 12px 32px rgba(8, 38, 75, 0.08);
+  --shadow-subtle: 0 4px 14px rgba(8, 38, 75, 0.06);
+  --radius-s: 7px;
+  --radius-m: 13px;
+  --radius-l: 20px;
+
+  /* Typography — Max 2 font families, local bundled */
+  --font-sans: 'Manrope', 'Segoe UI', Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', Consolas, monospace;
+
+  /* Stage Dimensions */
+  --stage-w: 1600px;
+  --stage-h: 900px;
+  --pad-x: 64px;
+  --pad-y: 52px;
+  --gutter: 24px;
+
+  /* Motion */
+  --ease-reveal: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-micro: 150ms;
+  --dur-reveal: 280ms;
+  --dur-stage: 400ms;
+}
+
+[data-motion='reduced'] {
+  --dur-micro: 80ms;
+  --dur-reveal: 120ms;
+  --dur-stage: 160ms;
+}
+
+[data-motion='off'] {
+  --dur-micro: 0ms;
+  --dur-reveal: 0ms;
+  --dur-stage: 0ms;
+}

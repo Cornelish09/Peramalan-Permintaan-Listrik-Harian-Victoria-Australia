@@ -1,0 +1,51 @@
+@page {
+  size: 1600px 900px;
+  margin: 0;
+}
+
+@media print {
+  html,
+  body,
+  #root {
+    width: 1600px !important;
+    height: auto !important;
+    overflow: visible !important;
+    background: #ffffff !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .deck-shell,
+  .deck-toolbar,
+  .overlay-backdrop,
+  .notes-drawer {
+    display: none !important;
+  }
+
+  .print-deck-only {
+    display: block !important;
+    width: 1600px;
+    margin: 0;
+    padding: 0;
+  }
+
+  .print-page {
+    width: 1600px;
+    height: 900px;
+    overflow: hidden;
+    page-break-after: always;
+    break-after: page;
+    position: relative;
+    background: #ffffff;
+  }
+
+  .print-page:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

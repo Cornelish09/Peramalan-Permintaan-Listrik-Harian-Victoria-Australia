@@ -1,0 +1,10 @@
+node_modules/
+dist/
+qa/screenshots/
+qa/viewports/
+qa/*.pdf
+qa/*.pptx
+qa/*report.json
+qa/contact-sheet-10slides.png
+*.log
+__pycache__/
